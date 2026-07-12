@@ -1,0 +1,18 @@
+LABS    
+8.Demux :IC 74LS155N,3_inpt,2grnd.
+ ->using logic gates (4 AND gates having 3 inpts,3 input with not )
+ 4 outputs from AND Gates ,LED connect with ground. 
+9.Decoder : IC 74LS42D 
+ ->using Logic Gates(2inpts,4 nand Gats,4 LEds con with grd)
+10.Seven Segment:IC 74LS47D ,4grnd,330->Ohm resistor
+11.SR-Latch NOR->74LS02 IC & NAND-> 74LS00 IC
+ ->using NAND gates (2 inputs, 2 gates, 2 Leds )
+  In its TT Nc occurs on 11,and invalid on 00
+ ->using NOR gates (2 inputs, 2 gates, 2 Leds)
+  In its TT Nc occurs on 00,and invalid on 11
+12.Clocked Sr Latch 
+  ->using and & nor(3 inpts conn with 2 AND gats then as input of both AND connect with Nor gts then 2 Leds)
+  ->using NAND gate(3 inputs conn wid 2 NAND Gats then as input of both NAND gats connect wid 2 NAND then 2 leds)
+13.D-Flip FLop: IC 74LS74N (4 inpts,2 outputs in IC both outps connect with 1Q after inputs, also vcc )
+   -> using AND and NOR : 2 inpts conn with AND gate, 1 is simple 2nd input wid not gate then both AND as output connect with NOR and then NOR connect with LED
+   -> using Nand , same as above but 4 gates of NAND and 1 only Not
